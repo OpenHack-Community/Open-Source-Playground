@@ -1,5 +1,4 @@
 // Hello World in Go
-//coo
 // Author: Open Source Playground Team
 // Description: A simple program that prints "Hello, World!" to the console
 
@@ -9,6 +8,6 @@ import "fmt"
 
 // main is the entry point of the program
 func main() {
-    fmt.Println("Hello, World!")
-    fmt.Println("Welcome to Open Source Playground! 🎮")
+	fmt.Println("Hello, World!")
+	fmt.Println("Welcome to Open Source Playground! 🎮")
 }
