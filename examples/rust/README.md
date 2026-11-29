@@ -39,7 +39,7 @@ Feel free to add more Rust examples! Some ideas:
 - Pattern matching examples
 
 ### Code Style Guidelines
-- Use `cargo fmt` to format your code automatically
+- Use `rustfmt` to format your code automatically
 - Follow Rust naming conventions (snake_case for variables and functions)
 - Add documentation comments with `///`
 - Handle errors explicitly (avoid `unwrap()` in examples)
@@ -48,13 +48,12 @@ Feel free to add more Rust examples! Some ideas:
 ### Rust Tools
 ```bash
 # Format your code
-cargo fmt
+rustfmt hello-world.rs
 
-# Check your code
-cargo check
-
-# Run tests
-cargo test
+# Check the formatting without changing the file
+rustfmt --check hello-world.rs
 ```
+
+`cargo fmt`, `cargo check` and `cargo test` do the same jobs inside a Cargo project (one created with `cargo new`); they do not work on a single file like the one in this folder.
 
 Happy coding! 🎉

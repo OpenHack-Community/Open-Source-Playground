@@ -33,8 +33,8 @@ Welcome to Open Source Playground! 🎮
 - `stl_containers.cpp` - shows `vector`, `map`, `set` and `queue` from the standard library
 
 ```bash
-g++ -std=c++17 -o stl_containers stl_containers.cpp
-./stl_containers
+g++ -std=c++17 -o stl_containers.out stl_containers.cpp
+./stl_containers.out
 ```
 
 ## Contributing C++ Examples
