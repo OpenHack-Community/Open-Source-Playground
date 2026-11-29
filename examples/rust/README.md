@@ -24,7 +24,7 @@ rustc hello-world.rs
 
 ## Expected Output
 ```
-Hello, World!
+Hello, World! 👋
 Welcome to Open Source Playground! 🎮
 ```
 
